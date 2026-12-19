@@ -20,6 +20,19 @@ const router = jsonServer.router(cheminBase);
 const middlewares = jsonServer.defaults();
 const rules = auth.rewriter(require('./routes.json'));
 
+// Autorise les sites hébergés sur une autre adresse à appeler cette API.
+server.use((requete, reponse, suite) => {
+  reponse.header('Access-Control-Allow-Origin', '*');
+  reponse.header('Access-Control-Allow-Headers', 'Content-Type, Authorization');
+  reponse.header('Access-Control-Allow-Methods', 'GET, POST, PUT, PATCH, DELETE, OPTIONS');
+
+  if (requete.method === 'OPTIONS') {
+    return reponse.sendStatus(204);
+  }
+
+  suite();
+});
+
 server.db = router.db;
 
 server.use(middlewares);
