@@ -1,10 +1,16 @@
 {
-  "users": [
+    "users": [
     {
       "email": "test@test.fr",
       "password": "$2a$10$ACUjiecksly3A71G17tKHOWIigwyYWz6uZuo36NFjftYNaxbyedt.",
       "name": "test",
       "id": 1
+    },
+    {
+      "email": "demo@taskflow.fr",
+      "password": "$2b$10$ZgG65sfxqvt8M/35lBRCWuKSjoxj1H7c8NpF5zDqG0gcKdltvBC2G",
+      "name": "Demo",
+      "id": 2
     }
   ],
   "projects": [
