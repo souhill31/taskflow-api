@@ -1,13 +1,17 @@
 {
   "name": "api",
   "version": "1.0.0",
-  "description": "",
+  "description": "API de TaskFlow",
   "main": "server.js",
   "scripts": {
-    "start": "node server.js"
+    "start": "node server.js",
+    "test": "jest"
   },
   "dependencies": {
     "json-server": "^0.17.3",
     "json-server-auth": "^2.1.0"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
   }
 }
